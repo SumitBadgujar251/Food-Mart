@@ -1,0 +1,169 @@
+/* ============================================
+   CART STYLES
+   ============================================ */
+
+.cart-drawer,
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.45);
+  z-index: 100;
+}
+
+.cart-drawer {
+  display: none;
+}
+
+.cart-drawer.open {
+  display: block;
+}
+
+.cart-panel {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: min(460px, 100%);
+  height: 100%;
+  background: #fffdfb;
+  border-radius: 0;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -10px 0 30px rgba(0,0,0,0.12);
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.cart-items {
+  flex: 1;
+  overflow: auto;
+  display: grid;
+  gap: 14px;
+  padding-right: 4px;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 12px;
+  background: white;
+}
+
+.cart-item img {
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
+  background: #fff6f0;
+  border-radius: 14px;
+  padding: 8px;
+}
+
+.cart-item h4 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.cart-item p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.qty-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-controls button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border);
+  background: #fff7ef;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background: transparent;
+  color: var(--danger);
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.coupon-box {
+  margin-top: 14px;
+  padding: 14px;
+  background: #fff7ef;
+  border-radius: 18px;
+  border: 1px dashed #f4b184;
+}
+
+.coupon-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.coupon-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.coupon-row input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 14px;
+  outline: none;
+}
+
+#couponMessage {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+}
+
+.summary {
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  display: grid;
+  gap: 8px;
+}
+
+.summary div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.total-row {
+  margin-top: 4px;
+  font-size: 1.12rem;
+  font-weight: 800;
+}
+
+.checkout-btn {
+  width: 100%;
+  margin-top: 16px;
+}

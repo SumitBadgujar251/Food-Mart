@@ -1,0 +1,31 @@
+/* ============================================
+   ADMIN STYLES
+   ============================================ */
+
+.admin-card {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.admin-card h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.admin-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.admin-total {
+  margin-top: 10px;
+  font-weight: 700;
+  color: var(--primary-dark);
+}

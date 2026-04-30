@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodMart - Food Delivery & E-commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <img src="Logo.png" alt="FoodMart logo">
+        <div>
+          <h1 style="display: flex; align-items: center; gap: 8px;">
+            FoodMart
+            <span id="adminHeartTrigger" style="cursor: pointer; font-size: 1.2rem; text-decoration: none;"
+              aria-label="Admin Login">❤️</span>
+          </h1>
+          <p>Fresh food, fast delivery</p>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#products">Menu</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="cartBtn" class="cart-btn" aria-label="Open cart">
+          Cart
+          <span id="cartCount" class="badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill">Flat 20% off on first order</span>
+          <h2>Order your Favourite Meals in Minutes</h2>
+          <p>
+            A modern food e-commerce website with cart, coupons, checkout, taxes,
+            delivery charges, order summary, and demo payment flow.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Shop Now</a>
+            <a href="#offers" class="btn btn-secondary">View Discounts</a>
+          </div>
+
+          <div class="highlights">
+            <div class="highlight-card">
+              <strong>30 min</strong>
+              <span>average delivery</span>
+            </div>
+            <div class="highlight-card">
+              <strong>50+</strong>
+              <span>menu items</span>
+            </div>
+            <div class="highlight-card">
+              <strong>24/7</strong>
+              <span>supported Order</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <img src="Delivery_Boy.png" alt="Delivery illustration">
+        </div>
+      </div>
+    </section>
+
+    <section class="brands section">
+      <div class="container">
+        <div class="section-head">
+          <h3>Trusted brands</h3>
+          <p>Popular restaurant and delivery partners</p>
+        </div>
+        <div class="brand-grid">
+          <img src="Zomato.png" alt="Zomato">
+          <img src="Swiggy.png" alt="Swiggy">
+          <img src="Burger_King.png" alt="Burger King">
+          <img src="McDonald's.png" alt="McDonald's">
+          <img src="Licious.png" alt="Licious">
+          <img src="Uber_Eats.png" alt="Uber Eats">
+        </div>
+      </div>
+    </section>
+
+    <section id="offers" class="offers section alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <h3>Special discounts</h3>
+          <p>Use these promo codes during checkout</p>
+        </div>
+
+        <div class="offer-grid">
+          <article class="offer-card">
+            <span class="offer-tag">WELCOME20</span>
+            <h4>20% off</h4>
+            <p>For first order. Max discount ₹200.</p>
+          </article>
+          <article class="offer-card">
+            <span class="offer-tag">SAVE10</span>
+            <h4>10% off</h4>
+            <p>On orders above ₹499. Max discount ₹150.</p>
+          </article>
+          <article class="offer-card">
+            <span class="offer-tag">FREESHIP</span>
+            <h4>Free delivery</h4>
+            <p>Delivery fee removed on orders above ₹299.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <h3>Featured Menu</h3>
+            <p>Search, filter, and add items to cart</p>
+          </div>
+
+          <div class="toolbar">
+            <input id="searchInput" type="text" placeholder="Search food..." />
+            <select id="categoryFilter">
+              <option value="all">All Categories</option>
+              <option value="Pizza">Pizza</option>
+              <option value="Burger">Burger</option>
+              <option value="Healthy">Healthy</option>
+              <option value="Dessert">Dessert</option>
+              <option value="Drinks">Drinks</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="productGrid" class="product-grid"></div>
+        
+        <div class="product-navigation">
+          <button id="prevProducts" class="nav-btn nav-btn-prev" disabled>‹</button>
+          <div class="product-indicators">
+            <span id="currentPage">1</span> / <span id="totalPages">1</span>
+          </div>
+          <button id="nextProducts" class="nav-btn nav-btn-next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section app-banner">
+      <div class="container app-banner-grid">
+        <div>
+          <h3>Fast checkout and secure ordering experience</h3>
+          <p>
+            This project includes cart management, quantity update, coupon discounts,
+            tax calculation, shipping, order placement, and a demo payment process.
+          </p>
+          <ul class="feature-list">
+            <li>Dynamic cart and local storage</li>
+            <li>Discount coupons and delivery offers</li>
+            <li>Checkout form with multiple payment methods</li>
+            <li>Responsive design for mobile and desktop</li>
+          </ul>
+        </div>
+        <img src="Contact_Us.jpg" alt="App banner">
+      </div>
+    </section>
+
+    <section id="contact" class="contact section alt-bg">
+      <div class="container contact-grid">
+        <div>
+          <h3>Contact Us</h3>
+          <p>Need catering or bulk orders? Send us a message.</p>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <input type="text" placeholder="Your name" required>
+              <input type="email" placeholder="Your email" required>
+            </div>
+            <div class="form-row">
+              <input type="tel" placeholder="Phone number" required>
+            </div>
+            <textarea placeholder="Write your message" rows="5" required></textarea>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+        </div>
+        <div class="contact-art">
+          <img src="Food_Plate.png" alt="Food plate">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="closeCartBtn" class="icon-btn">✕</button>
+      </div>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="coupon-box">
+        <label for="couponInput">Coupon Code</label>
+        <div class="coupon-row">
+          <input id="couponInput" type="text" placeholder="WELCOME20">
+          <button id="applyCouponBtn" class="btn btn-secondary">Apply</button>
+        </div>
+        <small id="couponMessage"></small>
+      </div>
+
+      <div class="summary">
+        <div><span>Subtotal</span><strong id="subtotalValue">₹0</strong></div>
+        <div><span>Discount</span><strong id="discountValue">- ₹0</strong></div>
+        <div><span>Tax (5%)</span><strong id="taxValue">₹0</strong></div>
+        <div><span>Delivery</span><strong id="deliveryValue">₹0</strong></div>
+        <div class="total-row"><span>Total</span><strong id="totalValue">₹0</strong></div>
+      </div>
+
+      <button id="checkoutBtn" class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <section id="checkoutModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="cart-header">
+        <h3>Checkout</h3>
+        <button id="closeCheckoutBtn" class="icon-btn">✕</button>
+      </div>
+
+      <form id="checkoutForm" class="checkout-form">
+        <div class="form-row">
+          <input type="text" id="customerName" placeholder="Full name" required>
+          <input type="email" id="customerEmail" placeholder="Email address" required>
+        </div>
+        <div class="form-row">
+          <input type="tel" id="customerPhone" placeholder="Phone number" required>
+          <input type="text" id="customerCity" placeholder="City" required>
+        </div>
+        <div class="form-row">
+          <input type="text" id="customerAddress" placeholder="Street address" required>
+          <input type="text" id="customerPincode" placeholder="Pincode" required>
+        </div>
+
+        <div class="payment-methods">
+          <p>Select payment method</p>
+          <label><input type="radio" name="paymentMethod" value="COD" checked> Cash on Delivery</label>
+          <label><input type="radio" name="paymentMethod" value="Card"> Card Payment</label>
+          <label><input type="radio" name="paymentMethod" value="UPI"> UPI</label>
+        </div>
+
+        <div id="cardFields" class="conditional-fields hidden">
+          <div class="form-row">
+            <input type="text" id="cardName" placeholder="Name on card">
+            <input type="text" id="cardNumber" maxlength="19" placeholder="Card number">
+          </div>
+          <div class="form-row">
+            <input type="text" id="cardExpiry" maxlength="5" placeholder="MM/YY">
+            <input type="text" id="cardCvv" maxlength="3" placeholder="CVV">
+          </div>
+        </div>
+
+        <div id="upiFields" class="conditional-fields hidden">
+          <div class="form-row">
+            <input type="text" id="upiId" placeholder="example@upi">
+          </div>
+        </div>
+
+        <div class="place-order-row">
+          <div>
+            <span>Total Payable</span>
+            <strong id="checkoutTotal">₹0</strong>
+          </div>
+          <button type="submit" class="btn btn-primary">Place Order</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="successModal" class="modal hidden">
+    <div class="modal-card success-card">
+      <h3>Order placed successfully 🎉</h3>
+      <p id="successText">Thank you for your order.</p>
+      <button id="continueShoppingBtn" class="btn btn-primary">Continue Shopping</button>
+    </div>
+  </section>
+
+  <section id="adminLoginModal" class="modal hidden">
+    <div class="modal-card" style="max-width: 400px; margin: 0 auto;">
+      <div class="cart-header">
+        <h3>Admin Login</h3>
+        <button id="closeAdminLoginBtn" class="icon-btn">✕</button>
+      </div>
+      <form id="adminLoginForm" class="checkout-form" style="margin-top: 20px;">
+        <div class="form-row" style="grid-template-columns: 1fr;">
+          <input type="text" id="adminUsername" placeholder="Username" required>
+        </div>
+        <div class="form-row" style="grid-template-columns: 1fr;">
+          <input type="password" id="adminPassword" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn btn-primary checkout-btn">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="adminOrdersModal" class="modal hidden">
+    <div class="modal-card" style="width: min(800px, 100%); max-height: 80vh; overflow-y: auto; margin: 0 auto;">
+      <div class="cart-header">
+        <h3>Admin Panel</h3>
+        <button id="closeAdminOrdersBtn" class="icon-btn">✕</button>
+      </div>
+      <div class="admin-panel-tabs" style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px;">
+        <button id="adminOrdersTabBtn" class="btn btn-secondary admin-tab active">Order Section</button>
+        <button id="adminContactsTabBtn" class="btn btn-secondary admin-tab">Contact Section</button>
+        <button id="adminSqlTabBtn" class="btn btn-secondary admin-tab">Database View</button>
+      </div>
+      <div id="adminPanelList" style="margin-top: 20px; display: grid; gap: 15px;">
+        <!-- Admin orders or contact submissions will be rendered here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Modular JavaScript Files (loaded in order) -->
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

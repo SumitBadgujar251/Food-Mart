@@ -1,0 +1,123 @@
+/* ============================================
+   SECTIONS & COMPONENTS STYLES
+   ============================================ */
+
+.section-head {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.section-head h3 {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  margin-bottom: 8px;
+}
+
+.section-head p {
+  color: var(--muted);
+}
+
+.section-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  text-align: left;
+}
+
+/* Brand Grid */
+.brand-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+
+.brand-grid img {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px;
+  height: 110px;
+  width: 100%;
+  object-fit: contain;
+  box-shadow: var(--shadow);
+}
+
+/* Offer Cards */
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.offer-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.offer-card h4 {
+  margin: 12px 0 8px;
+  font-size: 1.5rem;
+}
+
+.offer-card p {
+  color: var(--muted);
+}
+
+.offer-tag {
+  display: inline-flex;
+  background: var(--secondary);
+  color: white;
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.toolbar input,
+.toolbar select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 14px;
+  outline: none;
+  min-width: 220px;
+}
+
+/* App Banner */
+.app-banner-grid {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  padding: 26px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.app-banner-grid img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.feature-list {
+  margin-top: 16px;
+  padding-left: 18px;
+  color: var(--muted);
+}

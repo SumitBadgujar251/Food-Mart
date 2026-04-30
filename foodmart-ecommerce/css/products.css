@@ -1,0 +1,113 @@
+/* ============================================
+   PRODUCTS STYLES
+   ============================================ */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.product-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.nav-btn {
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--border);
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--primary);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.product-indicators {
+  font-weight: 600;
+  color: var(--muted);
+  min-width: 60px;
+  text-align: center;
+}
+
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.product-image {
+  height: 210px;
+  background: linear-gradient(180deg, #fff6f0, #fff1e8);
+  padding: 18px;
+  display: grid;
+  place-items: center;
+}
+
+.product-image img {
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-body {
+  padding: 18px;
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 14px;
+}
+
+.category-chip {
+  display: inline-flex;
+  margin: 10px 0 12px;
+  font-size: 0.82rem;
+  border-radius: 999px;
+  padding: 6px 10px;
+  background: #fff1e8;
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.product-price {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--secondary);
+}
+
+.product-footer {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.rating {
+  color: #b45309;
+  font-weight: 700;
+}
